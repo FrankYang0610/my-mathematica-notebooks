@@ -1,0 +1,180 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 14.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[      5173,        170]
+NotebookOptionsPosition[      4475,        149]
+NotebookOutlinePosition[      4874,        165]
+CellTagsIndexPosition[      4831,        162]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{"DSolve", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"m", " ", 
+     RowBox[{
+      RowBox[{"x", "''"}], "[", "t", "]"}]}], "==", 
+    RowBox[{
+     RowBox[{"-", "k"}], " ", 
+     RowBox[{"x", "[", "t", "]"}]}]}], ",", " ", 
+   RowBox[{"x", "[", "t", "]"}], ",", "t"}], "]"}]], "Input",
+ CellLabel->"In[2]:=",ExpressionUUID->"90bbc6fb-41e6-497d-a8c3-ec40b6904d52"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{"x", "[", "t", "]"}], "\[Rule]", 
+    RowBox[{
+     RowBox[{
+      TemplateBox[{"1"},
+       "C"], " ", 
+      RowBox[{"Cos", "[", 
+       FractionBox[
+        RowBox[{
+         SqrtBox["k"], " ", "t"}], 
+        SqrtBox["m"]], "]"}]}], "+", 
+     RowBox[{
+      TemplateBox[{"2"},
+       "C"], " ", 
+      RowBox[{"Sin", "[", 
+       FractionBox[
+        RowBox[{
+         SqrtBox["k"], " ", "t"}], 
+        SqrtBox["m"]], "]"}]}]}]}], "}"}], "}"}]], "Output",
+ CellChangeTimes->{3.982827067259796*^9},
+ CellLabel->"Out[2]=",ExpressionUUID->"eb656ed4-6baf-4b5f-9685-8e4b715d0bf5"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"DSolve", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"m", " ", 
+     RowBox[{
+      RowBox[{"x", "''"}], "[", "t", "]"}]}], "==", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"-", "k"}], " ", 
+      RowBox[{"x", "[", "t", "]"}]}], "-", 
+     RowBox[{"\[Gamma]", " ", 
+      RowBox[{
+       RowBox[{"x", "'"}], "[", "t", "]"}]}], "+", 
+     RowBox[{"F", " ", 
+      RowBox[{"Cos", "[", 
+       RowBox[{"\[CapitalOmega]", " ", "t"}], "]"}]}]}]}], ",", " ", 
+   RowBox[{"x", "[", "t", "]"}], ",", "t"}], "]"}]], "Input",
+ CellChangeTimes->{3.982827081963869*^9},
+ CellLabel->"In[3]:=",ExpressionUUID->"28505de8-aa07-48f5-b657-9aed08234282"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{"x", "[", "t", "]"}], "\[Rule]", 
+    RowBox[{
+     RowBox[{
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{
+        FractionBox["1", "2"], " ", "t", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", 
+           FractionBox["\[Gamma]", "m"]}], "-", 
+          FractionBox[
+           SqrtBox[
+            RowBox[{
+             RowBox[{
+              RowBox[{"-", "4"}], " ", "k", " ", "m"}], "+", 
+             SuperscriptBox["\[Gamma]", "2"]}]], "m"]}], ")"}]}]], " ", 
+      TemplateBox[{"1"},
+       "C"]}], "+", 
+     RowBox[{
+      SuperscriptBox["\[ExponentialE]", 
+       RowBox[{
+        FractionBox["1", "2"], " ", "t", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", 
+           FractionBox["\[Gamma]", "m"]}], "+", 
+          FractionBox[
+           SqrtBox[
+            RowBox[{
+             RowBox[{
+              RowBox[{"-", "4"}], " ", "k", " ", "m"}], "+", 
+             SuperscriptBox["\[Gamma]", "2"]}]], "m"]}], ")"}]}]], " ", 
+      TemplateBox[{"2"},
+       "C"]}], "+", 
+     FractionBox[
+      RowBox[{
+       RowBox[{"F", " ", "k", " ", 
+        RowBox[{"Cos", "[", 
+         RowBox[{"t", " ", "\[CapitalOmega]"}], "]"}]}], "-", 
+       RowBox[{"F", " ", "m", " ", 
+        SuperscriptBox["\[CapitalOmega]", "2"], " ", 
+        RowBox[{"Cos", "[", 
+         RowBox[{"t", " ", "\[CapitalOmega]"}], "]"}]}], "+", 
+       RowBox[{"F", " ", "\[Gamma]", " ", "\[CapitalOmega]", " ", 
+        RowBox[{"Sin", "[", 
+         RowBox[{"t", " ", "\[CapitalOmega]"}], "]"}]}]}], 
+      RowBox[{
+       SuperscriptBox["k", "2"], "-", 
+       RowBox[{"2", " ", "k", " ", "m", " ", 
+        SuperscriptBox["\[CapitalOmega]", "2"]}], "+", 
+       RowBox[{
+        SuperscriptBox["\[Gamma]", "2"], " ", 
+        SuperscriptBox["\[CapitalOmega]", "2"]}], "+", 
+       RowBox[{
+        SuperscriptBox["m", "2"], " ", 
+        SuperscriptBox["\[CapitalOmega]", "4"]}]}]]}]}], "}"}], 
+  "}"}]], "Output",
+ CellChangeTimes->{3.982827084488505*^9},
+ CellLabel->"Out[3]=",ExpressionUUID->"eb649908-4bcb-4a66-8c66-d05e3fd0c3b7"]
+}, Open  ]]
+},
+WindowSize->{808, 890},
+WindowMargins->{{Automatic, 179}, {-29, Automatic}},
+FrontEndVersion->"14.0 for Mac OS X ARM (64-bit) (December 12, 2023)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"f540fe6f-d3dd-46c2-905a-057bbbb15fed"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 385, 11, 30, "Input",ExpressionUUID->"90bbc6fb-41e6-497d-a8c3-ec40b6904d52"],
+Cell[968, 35, 650, 23, 58, "Output",ExpressionUUID->"eb656ed4-6baf-4b5f-9685-8e4b715d0bf5"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1655, 63, 655, 19, 30, "Input",ExpressionUUID->"28505de8-aa07-48f5-b657-9aed08234282"],
+Cell[2313, 84, 2146, 62, 115, "Output",ExpressionUUID->"eb649908-4bcb-4a66-8c66-d05e3fd0c3b7"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+
